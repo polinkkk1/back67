@@ -1,0 +1,31 @@
+Date: Fri, 19 Jun 2026 09:47:18 +0300
+From: =?UTF-8?B?UEhQTWFpbGVyINCg0L7QsdC+0YI=?= <system@openserver.local>
+Message-ID: <rEvWH9ksiyvwtvEhXBxKTVpPahoWjfyyjvsLWcPTyc@lp6>
+X-Mailer: PHPMailer 7.1.1 (https://github.com/PHPMailer/PHPMailer)
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary="b1=_rEvWH9ksiyvwtvEhXBxKTVpPahoWjfyyjvsLWcPTyc"
+Content-Transfer-Encoding: 8bit
+To: =?UTF-8?B?0JjQstCw0L0=?= <user1@example.com>, =?UTF-8?B?0JzQsNGA0LjRjw==?= <user2@example.com>
+Subject: =?UTF-8?B?0JvQoDY6INCi0LXRgdGC0LjRgNC+0LLQsNC90LjQtSBQSFBNYWlsZXI=?=
+
+--b1=_rEvWH9ksiyvwtvEhXBxKTVpPahoWjfyyjvsLWcPTyc
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+<h3>Выполнены пункты:</h3>
+                      <ul>
+                        <li>2.1 Отправлено HTML-сообщение</li>
+                        <li>2.2 Добавлено текстовое вложение</li>
+                        <li>2.3 Письмо ушло двум адресатам одновременно</li>
+                      </ul>
+
+--b1=_rEvWH9ksiyvwtvEhXBxKTVpPahoWjfyyjvsLWcPTyc
+Content-Type: text/plain; name="=?UTF-8?B?0JTQvtC60YPQvNC10L3Rgl/Qm9CgNi50eHQ=?="
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="=?UTF-8?B?0JTQvtC60YPQvNC10L3Rgl/Qm9CgNi50eHQ=?="
+
+0JrQvtC90YLQtdC90YIg0YLQtdGB0YLQvtCy0L7Qs9C+INCy0LvQvtC20LXQvdC40Y8g0LTQu9GP
+INCb0KA2Lg==
+
+--b1=_rEvWH9ksiyvwtvEhXBxKTVpPahoWjfyyjvsLWcPTyc--

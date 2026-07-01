@@ -1,0 +1,13 @@
+MIME-Version: 1.0
+Content-type:text/html;charset=UTF-8
+From: admin@openserver.local
+
+
+<html>
+<head><title>Тест</title></head>
+<body>
+  <h2>Успешно!</h2>
+  <p>Это письмо отправлено через встроенную функцию <b>mail()</b>.</p>
+  <p>Проверено локально в Open Server v6.</p>
+</body>
+</html>
